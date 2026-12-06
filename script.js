@@ -4,8 +4,6 @@
 // =========================================================================================
 
 const dataSoal = [
-
-  [
   {
     "id": 50,
     "soal": "Berikut ini adalah coding menggunakan Java yaitu spesifik membuat Class Person yang paling tepat adalah ....",
@@ -366,8 +364,6 @@ const dataSoal = [
   "jawaban": "D",
   "rationale": "String berada pada package java.lang sehingga tidak perlu diimpor secara manual. DriverManager juga bukan bagian dari java.io, melainkan java.sql. Oleh karena itu, opsi C dan D sama-sama tidak tepat."
 },
-
-]
   
 
 ];
