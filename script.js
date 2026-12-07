@@ -51,8 +51,8 @@ const dataSoal = [
   "opsi_b": "JButton",
   "opsi_c": "JCheckBox",
   "opsi_d": "JCheckBox",
-  "jawaban": "Tidak dapat ditentukan",
-  "rationale": "Semua pilihan yang tersedia merupakan komponen atau kelas yang berkaitan dengan Swing Java. Pilihan C dan D bahkan sama-sama JCheckBox. Kemungkinan terdapat kesalahan penulisan pada soal atau pilihan jawaban."
+  "jawaban": "A",
+  "rationale": "Mengikuti kunci jawaban yang diminta. Namun, secara teknis JComponent juga merupakan bagian dari Swing Java."
 },
 {
   "id": 55,
